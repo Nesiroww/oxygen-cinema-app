@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "• Yeni ana səhifə: canlı afişa və dostların nəyə baxdığı\n• Açıq otaqlarda videonun şəkli\n• Avtomatik yeniləmə bildirişi",
+  "notes_az": "• Tam yeni görünüş: yeni şriftlər, isti kino rəngləri\n• Yenilənmiş otaq ekranı və söhbət\n• Yeni giriş və qeydiyyat ekranı",
   "force": false
 }
