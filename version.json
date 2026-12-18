@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "• Moderator rolu: otaq sahibi dostunu moderator edə bilər — video, növbə, mesaj silmə, susdurma və çıxarma\n• Planlı film gecəsi: dostlarını seçib dəvət et, ana ekranda geri sayım və xatırlatma\n• Söhbətdə mesajı silmək (uzun bas)\n• Səsli zəng qopanda avtomatik bərpa olunur\n• Kompüter görünüşü və təhlükəsizlik düzəlişləri",
+  "notes_az": "• Google ilə qeydiyyat/giriş düzəldildi\n• İzləyicilər bir-birini görməmə problemi düzəldildi (internet qırılıb qayıdanda)\n• YouTube Mix/radio linkləri artıq xəta vermir — video birbaşa açılır\n• Moderator rolu, planlı film gecəsi, söhbətdə mesaj silmə",
   "force": false
 }
