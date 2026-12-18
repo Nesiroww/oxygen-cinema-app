@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "• Yeni otaq yaradanda video mənbəyini seç: YouTube, Link, Öz faylım, Google Drive\n• “＋ Video” düyməsi otaqda kateqoriyalarla\n• Öz faylını aç: filmi telefonundan seç, dostlarınla sinxron izlə",
+  "notes_az": "• Altyazı: öz faylına .srt/.vtt altyazı əlavə et (azərbaycan hərfləri dəstəklənir)\n• YouTube playlist linki yapışdır — bütün videolar növbəyə düşür\n• Davam et: öz faylını yenidən açanda qaldığın yerdən başla\n• “＋ Video” və yeni otaqda video kateqoriyaları",
   "force": false
 }
