@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "• Google ilə giriş/qeydiyyat yeniləndi: artıq brauzer açılmır, telefonun öz hesab seçicisi çıxır\n• İzləyicilər bir-birini görməmə problemi düzəldildi\n• YouTube Mix/radio linkləri artıq xəta vermir\n• Moderator rolu, planlı film gecəsi, söhbətdə mesaj silmə",
+  "notes_az": "• Video artıq donmur: zəif internetdə dayanmadan irəli-geri atılma aradan qalxdı\n• YouTube sinxronu daha dəqiq və sakit işləyir\n• Telefonu çevirəndə video kəsilib yenidən açılmır\n• Geri sayım pərdəsi artıq ekranda ilişib qalmır\n• Təhlükəsizlik gücləndirildi\n• 🎄 Yeni il bəzəyi və yeni il otağı",
   "force": false
 }
