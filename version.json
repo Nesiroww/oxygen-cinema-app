@@ -1,7 +1,7 @@
 {
-  "version": "1.2.8",
+  "version": "1.2.9",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "• 🔊 Səsli reaksiyalar: alqış, ba-dum-tss, konfeti\n• 🎬 Dostun film izləyəndə görünür — bir toxunuşla qoşul\n• 🔮 Təxmin oyunu və 🔥 ən canlı anlar\n• 🔗 Dəvət linki birbaşa tətbiqdə açılır\n• 🛡️ Söhbət spam-a qarşı qorunur (bu yeniləmə vacibdir)",
-  "force": true
+  "notes_az": "• ⏱️ Sinxron daha dəqiq: hamı eyni saniyədə\n• Kiçik fərqlər atlamadan, hiss olunmadan düzəlir\n• Pauzada hamı eyni kadrda dayanır\n• Zəif internetdə irəli-geri qaçma azaldı",
+  "force": false
 }
