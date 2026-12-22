@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "• 📹 Video zəng: səsli söhbətdə kameranı aç\n• 👥 Yalnız dostlar otağı: dostların şifrəsiz girir\n• 🎵 Musiqi rejimi: birlikdə musiqi dinlə\n• ▶️ Vimeo videoları da sinxron oynayır\n• 🇦🇿 İstəsən adının yanında ölkə bayrağı\n• 📱 Yan ekranda söhbət düzəldi, sinxron daha dəqiq",
+  "notes_az": "• ✨ Otaq sadələşdi: tablar yox, söhbət böyük\n• ⋯ Az lazım olan düymələr «Daha çox»-da\n• ➕ «Video» düyməsi ilə video seçimi bir yerdə\n• 🏠 Ana səhifədə dostlar və canlı otaqlar yuxarıda",
   "force": false
 }
