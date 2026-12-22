@@ -1,7 +1,7 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "• ✨ Otaq sadələşdi: tablar yox, söhbət böyük\n• ⋯ Az lazım olan düymələr «Daha çox»-da\n• ➕ «Video» düyməsi ilə video seçimi bir yerdə\n• 🏠 Ana səhifədə dostlar və canlı otaqlar yuxarıda",
+  "notes_az": "• 🎬 YouTube-da kanal sahibinin bağladığı filmlər də artıq tətbiqdə açılır və sinxron gedir\n• ✨ Sadə otaq: söhbət böyük, az lazım olan düymələr «Daha çox»-da",
   "force": false
 }
