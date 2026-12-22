@@ -1,7 +1,7 @@
 {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "• 🧠 Otaqda viktorina: 20 saniyə, düz tapan xal qazanır\n• 🏁 Həftənin çağırışı: dostlarla 3 video, 2 saat, 30 reaksiya\n• 🎖️ 10 nişan qazan\n• 🔴 İndi canlı otaqlara bir toxunuşla qoşul",
+  "notes_az": "• 🚫 Otaq sahibi pozucunu səbəbini göstərərək çıxara bilir (söyüş, spam və s.)\n• Çıxarılan adam səbəbi görür\n• 🧠 Viktorina, 🏁 həftəlik çağırış və nişanlar",
   "force": false
 }
