@@ -1,7 +1,7 @@
 {
-  "version": "1.2.9",
+  "version": "1.2.10",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "• ⏱️ Sinxron daha dəqiq: hamı eyni saniyədə\n• Kiçik fərqlər atlamadan, hiss olunmadan düzəlir\n• Pauzada hamı eyni kadrda dayanır\n• Zəif internetdə irəli-geri qaçma azaldı",
+  "notes_az": "• ⏱️ Sinxron daha dəqiq: hamı eyni saniyədə\n• Kiçik fərqlər atlamadan, hiss olunmadan düzəlir\n• Pauzada hamı eyni kadrda dayanır\n• Sabitlik düzəlişləri",
   "force": false
 }
