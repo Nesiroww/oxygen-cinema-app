@@ -1,7 +1,7 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "• 🎄 Otaqlarda Yeni il işıqları və bayram reaksiyaları\n• 🎆 31 dekabr gecəsi otaqda hamı birlikdə geri sayır, sonra fişəng\n• 🎬 Kinoteatr rejimi: söhbət gizlənir, yalnız film qalır\n• Sinxron və sürət düzəlişləri",
+  "notes_az": "• 📊 Söhbətdə sorğu: hamı səs verir\n• 📍 Bu anı paylaş: toxunan həmin səhnəyə keçir\n• ✨ Mənim 2026-m: ilin xülasəsi, Instagram-da paylaş\n• ▶ Ən çox 👍 alan video növbəti oynayır\n• 😀 Emojilər hər cihazda eyni\n• ⚡ Donmalar azaldı",
   "force": false
 }
