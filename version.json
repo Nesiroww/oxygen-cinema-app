@@ -1,7 +1,7 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "Google Drive: Drive-dakı öz videonu otaqda hamıya göstər (saytdan seçilir, tətbiqdə izlənir). Fayl Drive-ında bağlı qalır.",
+  "notes_az": "Yeni görünüş: Netflix kimi afişa sətirləri, yeni loqo, rahat otaq yaratma, otaqda filmin adı və sadə düymələr. Instagram Stories üçün bilet, video kiçik pəncərədə oynayır, reaksiya anları, janr filtri, Yeni il işıqları.",
   "force": false
 }
