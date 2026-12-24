@@ -1,7 +1,7 @@
 {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "Yeni: «Web» rejimi — istənilən saytdakı videonu dostlarla birlikdə izlə. Hamı hazır olanda video birlikdə başlayır, ortaq altyazı, «Baxacaqlarımız» siyahısı, Twitch/Kick, kimsə danışanda filmin səsi azalır, internet qayıdanda avtomatik sinxron, 18+ otaq, Android TV.",
+  "notes_az": "Düzəlişlər: otaq yaradanda «Web» seçimi əlavə olundu. Musiqi rejimində səs gəlmirdisə, indi «Səsi aç» düyməsi çıxır. Video bəzən özü dayanırdı — düzəldi. «Haqqında» bölməsində düzgün versiya görünür.",
   "force": false
 }
