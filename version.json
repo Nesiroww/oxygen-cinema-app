@@ -1,7 +1,7 @@
 {
-  "version": "1.3.9",
+  "version": "1.3.10",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "Web rejimi: film başlamazdan əvvəl də saytın yazıları və menyusu görünmür — ekranda yalnız pleyer qalır. Saytın fon videosu artıq film sayılmır, əsl pleyer tapılır.",
+  "notes_az": "Təhlükəsizlik yeniləməsi: bağlı otaqlar daha etibarlı, saxta sistem mesajları və dost kodu oğurluğu bağlandı, linklə otağa girməzdən əvvəl soruşulur, Web rejimində reklamlar pleyeri yönləndirə bilmir.",
   "force": false
 }
