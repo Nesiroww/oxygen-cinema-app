@@ -1,7 +1,7 @@
 {
-  "version": "1.3.11",
+  "version": "1.3.12",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "Söhbət yeniləndi: kimin yazdığı görünür, mesajda filmin saniyəsi (toxun — o ana keç), spoyleri gizlətmək, kinoteatrda mesajlar videonun üstündə, yeni gələnə «Salam de», söhbətdəki YouTube linkini bir toxunuşla növbəyə əlavə et. Ana səhifə və otaq yaratma da daha səliqəli.",
+  "notes_az": "Vacib düzəliş: qaranlıq rejimdə tətbiq açılanda bağlanırdı — düzəldi. İndi bir fayl həm yeni, həm köhnə telefonlara uyğundur.",
   "force": false
 }
