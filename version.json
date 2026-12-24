@@ -1,7 +1,7 @@
 {
-  "version": "1.3.7",
+  "version": "1.3.8",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "Düzəlişlər: otaq yaradanda «Web» seçimi əlavə olundu. Musiqi rejimində səs gəlmirdisə, indi «Səsi aç» düyməsi çıxır. Video bəzən özü dayanırdı — düzəldi. «Haqqında» bölməsində düzgün versiya görünür.",
+  "notes_az": "Web rejimi təmizləndi: film oynayanda saytın yazıları, düymələri və reklamları («Yardım», «Endir») artıq görünmür — ekranda yalnız film qalır. Otaq yaradanda «Web» seçimi, musiqi rejimində «Səsi aç» düyməsi.",
   "force": false
 }
