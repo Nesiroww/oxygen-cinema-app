@@ -1,7 +1,7 @@
 {
-  "version": "1.3.14",
+  "version": "1.3.15",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "Web rejimi: yalnız film görünür, saytın yazıları və reklamları yox. «Böyüt» düyməsi filmi Oxygen-in öz tam ekranında açır, videoda rahat idarə düymələri var.",
+  "notes_az": "Web rejimində «böyüt» düzəldi: tam ekran artıq öz-özünə bağlanmır. Yalnız film görünür, videoda rahat idarə düymələri var.",
   "force": false
 }
