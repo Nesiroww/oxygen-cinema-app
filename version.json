@@ -1,7 +1,7 @@
 {
-  "version": "1.3.13",
+  "version": "1.3.14",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "Tətbiq daha dayanıqlıdır: qaranlıq rejimdə açılmama problemi aradan qalxıb, bir fayl həm yeni, həm köhnə telefonlara uyğundur. Seçdiyin video açılmasa, səbəbi yazılır və başqasını seçə bilirsən.",
+  "notes_az": "Web rejimi: yalnız film görünür, saytın yazıları və reklamları yox. «Böyüt» düyməsi filmi Oxygen-in öz tam ekranında açır, videoda rahat idarə düymələri var.",
   "force": false
 }
