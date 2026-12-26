@@ -1,7 +1,7 @@
 {
-  "version": "1.3.16",
+  "version": "1.3.17",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "Yarımçıq qalan filmə dostunla qaldığınız yerdən davam et. «Bizim kino»: dostunla birlikdə baxdıqlarınız bir səhifədə. Yeni «Filmlər» bölməsi. Dostun səni filmə çağıranda zəng kimi bildiriş.",
+  "notes_az": "Səsli mesaj: düyməni basıb saxla, danış, burax. Kino stikerləri. Dostunla yazışmada cavab, reaksiya və «Oxundu». Dostuna film göndər, «Birlikdə baxaq» ilə dərhal otaq açılsın. Mesajı 5 dəqiqə ərzində düzəltmək və tərcümə etmək olur.",
   "force": false
 }
