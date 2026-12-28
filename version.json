@@ -1,7 +1,7 @@
 {
-  "version": "1.3.20",
+  "version": "1.3.21",
   "url": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema.apk",
   "url_armv7": "https://github.com/Nesiroww/oxygen-cinema-app/raw/main/OxygenCinema-armv7.apk",
-  "notes_az": "Google Drive filmlərində sinxron düzəldi: internet qısa kəsiləndə yayım özü qayıdır, Google girişinin vaxtı bitəndə film əvvələ qayıtmır, öz yerində gözləyir. Səsli və görüntülü zəng daha etibarlı qoşulur.",
+  "notes_az": "Web rejimi: filmi başqa saytdan açanda oynat, dayandır və irəli çək indi hamıda eyni vaxtda işləyir, saytın öz düymələri görünmür. Söhbət: çox mesaj olanda donmur və həmişə son mesajı göstərir.",
   "force": false
 }
